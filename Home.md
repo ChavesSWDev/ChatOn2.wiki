@@ -23,8 +23,4 @@ Sinta-se à vontade para explorar nossa documentação e contribuir com seu feed
 Divirta-se no **ChatOn**!
 
 Atenciosamente,
-Equipe do ChatOn
-
----
-
-[GitHub](https://github.com/ChavesSWDev/ChatOn2) | [Voltar ao início da página](#bem-vindo-à-documentação-do-app-chaton)
+Equipe do ChatOn.
