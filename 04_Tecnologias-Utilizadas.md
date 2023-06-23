@@ -16,12 +16,6 @@ O **PicsArt** é um aplicativo de edição de imagens amplamente utilizado. Ele 
 
 ---
 
-## [ChatOn](https://github.com/ChavesSWDev/ChatOn2)
-
-O **ChatOn** é uma plataforma de chat moderna e interativa, desenvolvida especificamente para este projeto. Ele oferece recursos avançados de mensagens em tempo real, permitindo que os usuários se comuniquem de forma rápida e eficiente. O ChatOn foi desenvolvido com tecnologias web modernas, como HTML5, CSS3 e JavaScript, para garantir uma experiência de usuário fluida e responsiva.
-
----
-
 ## [Diagrams.net](https://app.diagrams.net/)
 
 O **Diagrams.net**, anteriormente conhecido como Draw.io, é uma ferramenta online para criação de diagramas e fluxogramas. Ela fornece uma ampla gama de recursos para criar diagramas visuais, incluindo diagramas de classes, fluxogramas, diagramas de sequência, entre outros. Pode ser útil no projeto para criar diagramas de classe ou outros tipos de diagramas que auxiliem na compreensão e visualização da estrutura do aplicativo de chat.
