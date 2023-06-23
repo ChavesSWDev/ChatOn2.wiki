@@ -1,7 +1,5 @@
 # Documento de Requisitos
 
-## ChatOn
-
 O objetivo deste sistema de comunicação é criar uma plataforma de chat que facilite o diálogo entre duas pessoas, permitindo apenas mensagens de texto. O sistema será utilizado de forma contínua no dia a dia, garantindo um nível de segurança através de um sistema de login e senha única para cada tipo de usuário. Será necessária a autenticação de email e senha para evitar confusões entre usuários com nomes idênticos ou semelhantes.
 
 O meio de comunicação utilizado pelo sistema será uma rede local, com as informações de cada usuário e conversa sendo armazenadas em um banco de dados.
