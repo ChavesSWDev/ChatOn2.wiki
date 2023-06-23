@@ -1,5 +1,3 @@
-# Requisitos Funcionais do Sistema
-
 O objetivo deste sistema de comunicação é criar uma plataforma de chat que facilite o diálogo entre duas pessoas, permitindo apenas mensagens de texto. O sistema será utilizado de forma contínua no dia a dia, garantindo um nível de segurança através de um sistema de login e senha única para cada tipo de usuário. Será necessária a autenticação de email e senha para evitar confusões entre usuários com nomes idênticos ou semelhantes.
 
 O meio de comunicação utilizado pelo sistema será uma rede local, com as informações de cada usuário e conversa sendo armazenadas em um banco de dados.
@@ -35,3 +33,22 @@ O sistema deve garantir a segurança das contas de todos os usuários cadastrado
 
 ### Requisito RNF04 - Escalabilidade
 O sistema deve ser capaz de lidar com o crescimento do número de usuários e volume de mensagens sem comprometer o desempenho. Deve ser possível adicionar recursos adicionais, como servidores ou capacidade de armazenamento, para atender às demandas crescentes do sistema.
+<br><br><br><br>
+
+## Requisitos Funcionais do Sistema
+
+### Funcionalidades do sistema
+
+Nesta seção, serão descritas as funcionalidades completas do sistema para auxiliar no desenvolvimento. Será feita uma distribuição em camadas das classes do sistema, facilitando o entendimento global do sistema.
+
+A imagem abaixo representa a estrutura da pasta Model, que abrigará as classes a serem desenvolvidas no projeto, contribuindo para o alcance dos objetivos propostos.
+
+![Model](https://github.com/ChavesSWDev/ChatOn2/blob/master/Imagens/Pasta%20Model%20com%20Classes.png)
+<br><br>
+A próxima imagem representa a estrutura da pasta Control, que abriga o UsuarioController que faz conexão direta com o banco de dados para criar, salvar e alterar dados.
+
+![Control](https://github.com/ChavesSWDev/ChatOn2/blob/master/Imagens/Pasta%20Control%20com%20UsuarioController.png)
+<br><br>
+A próxima imagem representa a estrutura da pasta View, que abriga os formulários que criam as interfaces gráficas do projeto, além também de compor a estrutura backend do código para cada campo que o usuário interagir.
+
+![View](https://github.com/ChavesSWDev/ChatOn2/blob/master/Imagens/Pasta%20View%20com%20Forms.png)
