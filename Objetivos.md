@@ -1,5 +1,3 @@
-# Objetivos
-
 Estes são os principais objetivos deste projeto:
 
 ## [Objetivo 1](#objetivo-1)
