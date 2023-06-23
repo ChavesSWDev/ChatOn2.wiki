@@ -6,7 +6,7 @@ Para proporcionar uma experiência de usuário aprimorada, será implementada a 
 
 Será necessário também implementar um sistema que permita adicionar usuários diferentes a uma lista de amigos, possibilitando a comunicação entre eles posteriormente.
 
-## Requisitos Principais
+## [Principais Requisitos](#principais-requisitos)
 
 - Criação de uma plataforma de chat para diálogo entre duas pessoas.
 - Suporte apenas a mensagens de texto.
@@ -18,7 +18,7 @@ Será necessário também implementar um sistema que permita adicionar usuários
 - Sistema de lista de amigos para adicionar usuários diferentes e permitir a comunicação entre eles.
 <br><br><br><br>
 
-## Requisitos não funcionais do Sistema
+## [Requisitos não funcionais do Sistema](#requisitos-não-funcionais-do-sistema)
 
 Os requisitos não funcionais do sistema descrevem aspectos relacionados à utilização, desempenho, segurança, escalabilidade e outras funcionalidades não funcionais.
 
@@ -35,9 +35,7 @@ O sistema deve garantir a segurança das contas de todos os usuários cadastrado
 O sistema deve ser capaz de lidar com o crescimento do número de usuários e volume de mensagens sem comprometer o desempenho. Deve ser possível adicionar recursos adicionais, como servidores ou capacidade de armazenamento, para atender às demandas crescentes do sistema.
 <br><br><br><br>
 
-## Requisitos Funcionais do Sistema
-
-### Funcionalidades do sistema
+## [Requisitos Funcionais do Sistema](#requisitos-funcionais-do-sistema)
 
 Nesta seção, serão descritas as funcionalidades completas do sistema para auxiliar no desenvolvimento. Será feita uma distribuição em camadas das classes do sistema, facilitando o entendimento global do sistema.
 
